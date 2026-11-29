@@ -1,12 +1,27 @@
-# OpenShot
+<!-- header:start -->
+<h1 align="center">OpenShot</h1>
 
-<!-- posters:start -->
 <p align="center">
-  <img src="docs/posters/android.png" alt="OpenShot – Android" width="460">
+  <a href="https://redzikowski.com/portfolio/openshot"><img src="docs/readme/icon.png" alt="OpenShot" width="128" height="128"></a>
 </p>
 
-<p align="center"><a href="https://redzikowski.com/portfolio/openshot">redzikowski.com/portfolio/openshot</a></p>
-<!-- posters:end -->
+<p align="center">
+  <strong>Aparat, kamera i dyktafon w jednej aplikacji na Androida – z RAW/DNG, obliczeniowym trybem nocnym, fuzją HDR, ręcznym trybem Pro i studiem dźwięku.</strong><br>
+  <em>Camera, video camera and voice recorder in one Android app – with RAW/DNG, computational night mode, HDR fusion, a manual Pro mode and an audio studio.</em>
+</p>
+
+<p align="center">
+  <a href="https://redzikowski.com/portfolio/openshot"><img alt="download" src="https://img.shields.io/github/v/release/BlackSingularities/OpenShot?label=download&color=fe7d37&filter=v*"></a>
+  <a href="https://buycoffee.to/adamredzikowski"><img alt="support buycoffee.to" src="https://img.shields.io/badge/support-buycoffee.to-ff5f5f"></a>
+  <img alt="Android 10+" src="https://img.shields.io/badge/Android-10%2B-34A853">
+</p>
+
+<p align="center">
+  <img src="docs/readme/screenshot-1.webp" alt="Ustawienia OpenShot: wykryte aparaty, obiektywy i formaty zapisu" width="260">
+  <img src="docs/readme/screenshot-2.webp" alt="OpenShot – Tryb ręczny (Android)" width="260">
+  <img src="docs/readme/screenshot-3.webp" alt="OpenShot – Dyktafon (Android)" width="260">
+</p>
+<!-- header:end -->
 
 **Aparat, kamera i dyktafon w jednej aplikacji na Androida** – z RAW/DNG, obliczeniowym trybem nocnym, fuzją HDR, ręcznym trybem Pro, płynnym zoomem i studiem dźwięku.
 
@@ -89,3 +104,13 @@ Wydania podpisuje CI kluczem z sekretów repozytorium (`SIGNING_KEYSTORE_BASE64`
 **Projekt i wykonanie: [redzikowski.com](https://redzikowski.com)**
 
 <a href="https://buycoffee.to/adamredzikowski" target="_blank"><img src="https://buycoffee.to/static/img/share/share-button-dark--pl.png" style="width: 351px; height: 92px" width="351" height="92" alt="Postaw kawę dla adamredzikowski na buycoffee.to"></a>
+
+## Plakaty
+
+<!-- posters:start -->
+<p align="center">
+  <img src="docs/posters/android.png" alt="OpenShot – Android" width="460">
+</p>
+
+<p align="center"><a href="https://redzikowski.com/portfolio/openshot">redzikowski.com/portfolio/openshot</a></p>
+<!-- posters:end -->
