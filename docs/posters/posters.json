@@ -11,13 +11,63 @@
       "title": "Aparat z *ręczną kontrolą*",
       "lead": "Zdjęcia RAW, tryb nocny i HDR, ręczny tryb Pro, wideo i dyktafon nagrywający w tle – w jednej aplikacji.",
       "shots": [
-        { "src": "../screenshots/android/01-reczny.png", "caption": "Tryb ręczny" },
-        { "src": "../screenshots/android/03-wideo.png", "caption": "Wideo" },
-        { "src": "../screenshots/android/02-dyktafon.png", "caption": "Dyktafon" },
-        { "src": "../screenshots/android/05-nagrania.png", "caption": "Nagrania" }
+        {
+          "src": "../screenshots/android/01-reczny.png",
+          "caption": "Tryb ręczny"
+        },
+        {
+          "src": "../screenshots/android/03-wideo.png",
+          "caption": "Wideo"
+        },
+        {
+          "src": "../screenshots/android/02-dyktafon.png",
+          "caption": "Dyktafon"
+        },
+        {
+          "src": "../screenshots/android/05-nagrania.png",
+          "caption": "Nagrania"
+        }
       ],
-      "features": ["RAW (DNG)", "tryb nocny i HDR", "ISO i czas do 30 s", "długie naświetlanie", "poklatkowy i zwolnione tempo", "nagrywanie w tle"],
-      "meta": "Android 10 lub nowszy"
+      "features": [
+        "RAW (DNG)",
+        "tryb nocny i HDR",
+        "ISO i czas do 30 s",
+        "długie naświetlanie",
+        "poklatkowy i zwolnione tempo",
+        "nagrywanie w tle"
+      ],
+      "meta": "Android 10 lub nowszy",
+      "en": {
+        "file": "android-en.png",
+        "title": "A camera with *manual control*",
+        "lead": "RAW photos, night and HDR modes, a manual Pro mode, video and a voice recorder that records in the background – in one app.",
+        "features": [
+          "RAW (DNG)",
+          "night and HDR modes",
+          "ISO and shutter up to 30 s",
+          "long exposure",
+          "time-lapse and slow motion",
+          "background recording"
+        ],
+        "meta": "Android 10 or newer",
+        "shots": [
+          {
+            "caption": "Manual mode"
+          },
+          {
+            "caption": "Video"
+          },
+          {
+            "caption": "Voice recorder"
+          },
+          {
+            "caption": "Recordings"
+          }
+        ]
+      }
     }
-  ]
+  ],
+  "en": {
+    "label": "camera · video · voice recorder"
+  }
 }
