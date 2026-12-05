@@ -1114,6 +1114,18 @@ private fun Credits() {
                 .clickable { runCatching { uriHandler.openUri("https://buycoffee.to/adamredzikowski") } }
                 .padding(horizontal = 18.dp, vertical = 10.dp),
         )
+        Text(
+            "PayPal",
+            fontSize = 13.sp,
+            color = Color.White,
+            fontWeight = FontWeight.SemiBold,
+            modifier = Modifier
+                .padding(bottom = 4.dp)
+                .clip(RoundedCornerShape(50))
+                .background(Color(0xFF0070BA))
+                .clickable { runCatching { uriHandler.openUri("https://paypal.me/AdamRedzikowski") } }
+                .padding(horizontal = 18.dp, vertical = 10.dp),
+        )
     }
 }
 
